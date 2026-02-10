@@ -1,0 +1,16 @@
+# Echidna artifacts
+corpus/
+crytic-export/
+# Echidna logs & temp files
+*.echidna
+echidna.log
+# Solidity / build artifacts
+build/
+out/
+cache/
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
